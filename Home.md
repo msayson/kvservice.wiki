@@ -10,7 +10,7 @@ For systems with business-critical data, some form of distributed data storage m
 
 [[design_mockups/images/variation1singleserver.png]]
 
-What happens if our server crashes, experiences a hardware failure, or otherwise becomes compromised?  Clients will no longer be able to access our services, and all of our data is potentially at risk.
+What happens if our server crashes, experiences a hardware failure, or otherwise becomes compromised?  Clients will no longer be able to access our services, and we may lose all of our data.
 
 Is there any way to avoid this?  Well, why do we have to store all our data on the server the client interacts with?
 
