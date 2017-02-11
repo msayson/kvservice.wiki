@@ -20,8 +20,8 @@ In this scenario, a front-end failure temporarily results in loss of user access
 
 We have a few options.  We could:
 
-1) Monitor the front-end server process and swap in a replacement process if it becomes responsive.
+1) Monitor the front-end server process and swap in a replacement if it becomes responsive.
 
-2) Run multiple front-end server processes concurrently and allow clients to access any given front-end server.
+2) Run multiple front-end processes concurrently and allow clients to access any given one.
 
-   - If the goal is to survive any given failure, at least one front-end process should be on a separate machine.
+   - If the goal is to survive any given failure, at least one should be on a separate machine.
