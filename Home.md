@@ -18,10 +18,4 @@ Consider storing data on back-end servers that the front-end server interacts wi
 
 In this scenario, a front-end failure temporarily results in loss of user access to the system, but doesn't affect the integrity of our data.  How can we recover from a front-end server failure?
 
-We have a few options.  We could:
-
-1) Monitor the front-end server process and swap in a replacement if it becomes responsive.
-
-2) Run multiple front-end processes concurrently and allow clients to access any given one.
-
-   - If the goal is to survive any given failure, at least one front-end server should be on a separate machine.
+We could try to minimize downtime by monitoring the front-end server process and swapping in a replacement if it becomes responsive.  Alternatively, we could run multiple front-end processes concurrently, and allow clients to access any given one.  Note that if the goal is to survive any given failure, at least one front-end should be hosted on a separate machine.
