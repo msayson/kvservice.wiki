@@ -20,8 +20,8 @@ In this scenario, a front-end failure temporarily results in loss of user access
 
 We have a few options.  We could:
 
-1) Run a background service on another machine that monitors the front-end server process.  If it becomes unresponsive, we can kill it and start a new process on the same port.
+1) Monitor the front-end server process and swap in a replacement process if it becomes responsive.
 
-2) Run a secondary front-end that can be swapped in for the primary process at any time by redirecting a fully qualified domain name to a different ip:port.
+2) Run multiple front-end server processes concurrently and allow clients to access any given front-end server.
 
-3) Run multiple front-ends concurrently and allow clients to access any given front-end server.
+   - If the goal is to survive any given failure, at least one front-end process should be on a separate machine.
