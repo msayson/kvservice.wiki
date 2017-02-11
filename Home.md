@@ -24,4 +24,4 @@ We have a few options.  We could:
 
 2) Run multiple front-end processes concurrently and allow clients to access any given one.
 
-   - If the goal is to survive any given failure, at least one should be on a separate machine.
+   - If the goal is to survive any given failure, at least one front-end server should be on a separate machine.
